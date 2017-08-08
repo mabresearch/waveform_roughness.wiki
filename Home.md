@@ -6,5 +6,6 @@ Waveform properties we have chosen to study include:
 3. Waveform standard deviation about the y-axis
 4. Maximum waveform return energy
 5. Total waveform return energy
+
 All data used in this project is from NSIDC, and is in HDF5 format. Matlab is used to 1) extract the data 2) combine data from the GLAH01 data set with data from the GLAH14 data set 3) Cclculate various waveform properties mentioned above and 4) generate plots / measure correlation between surface slope and these properties.
 ![ICESat](http://www.csr.utexas.edu/glas/graphics/is_bot200.jpg)
